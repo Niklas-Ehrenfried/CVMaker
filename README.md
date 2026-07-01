@@ -41,13 +41,6 @@ Add, edit, reorder, or delete sections as needed. Supports:
 
 ---
 
-## 🛠 Tech Stack
-
-- **Core**: Vanilla HTML5, CSS3 Custom Properties (Variables), JavaScript (ES Modules)
-- **Tooling**: Vite (Dev Server), Node.js (Build/Compilation Script)
-
----
-
 ## 🚀 Getting Started
 
 ### Prerequisites
@@ -98,8 +91,3 @@ This file can be opened directly in any browser without a web server, making it 
 │       ├── theme-navy-timeline.css
 │       └── ...
 ```
-
----
-
-## 📄 License
-This project is open-source and free to customize.
