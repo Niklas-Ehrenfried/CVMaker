@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive CV Creator & Editor</title>
+  <link rel="stylesheet" href="./src/styles/base.css">
+  <link rel="stylesheet" href="./src/styles/theme-navy-timeline.css">
+  <link rel="stylesheet" href="./src/styles/theme-modern-minimalist.css">
+  <link rel="stylesheet" href="./src/styles/theme-classic-editorial.css">
+</head>
+<body>
+
+  <div class="app-layout">
+    <!-- Editor Sidebar Panel -->
+    <aside id="editor-panel" class="editor-panel no-print">
+      <!-- Dynamic editor forms rendered here -->
+    </aside>
+
+    <!-- CV Preview Panel -->
+    <main id="preview-panel" class="preview-panel">
+      <!-- Floating theme selector and PDF export instructions (hidden when printing) -->
+      <div class="toolbar no-print">
+        <div class="toolbar-info" style="display: flex; align-items: center; gap: 0.5rem;">
+          <button id="btn-print-pdf" class="editor-btn editor-btn-primary" style="background-color: #10b981; font-size: 0.8rem; padding: 0.4rem 0.8rem;">Als PDF exportieren</button>
+          <button id="btn-zoom-fit" class="editor-btn editor-btn-secondary" style="font-size: 0.8rem; padding: 0.4rem 0.8rem;" title="Alle Gruppen skalieren damit der Inhalt auf 1 Seite passt">Auf 1 Seite zoomen</button>
+          <span style="font-size: 0.75rem; color: #64748b;">(Ränder: Keine, Hintergrundgrafiken: Aktiviert)</span>
+        </div>
+        <div class="toolbar-controls">
+          <label for="theme-select" class="theme-select-label">Stil:</label>
+          <select id="theme-select" class="theme-select">
+            <option value="navy-timeline">Navy Timeline (Original)</option>
+            <option value="modern-minimalist">Modern Minimalist</option>
+            <option value="classic-editorial">Classic Editorial (ATS Friendly)</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Render container for the CV -->
+      <div id="cv-root" class="cv-container">
+        <!-- Rendered dynamically by src/main.js -->
+      </div>
+    </main>
+  </div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

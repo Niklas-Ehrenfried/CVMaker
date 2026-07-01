@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.DS_Store
+.tempmediaStorage/
+*.pdf
+!Example_Lebenslauf.pdf
+private_cv_data.json

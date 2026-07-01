@@ -1,0 +1,438 @@
+/* Theme: Navy Timeline (Original Concept) - Scoped for Modular Column Color Shifts */
+
+.layout-navy-timeline {
+  display: flex;
+  line-height: 1.35;
+}
+
+/* SIDEBAR COLUMN (DARK BACKGROUND) */
+.layout-navy-timeline .sidebar {
+  width: 30%;
+  background-color: #323f4f;
+  color: #cbd5e1;
+  padding: 1.5em 1.2em;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  flex-shrink: 0;
+}
+
+.layout-navy-timeline .profile-photo-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1.5em;
+}
+
+.layout-navy-timeline .profile-photo {
+  width: 10em;
+  height: 10em;
+  border-radius: 50%;
+  border: 0.2em solid #94a3b8;
+  object-fit: cover;
+  object-position: center;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+/* MAIN COLUMN (LIGHT BACKGROUND) */
+.layout-navy-timeline .main-content {
+  width: 70%;
+  background-color: #ffffff;
+  color: #334155;
+  padding: 2em 2.2em 1.5em 2.2em;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+}
+
+.layout-navy-timeline .main-header {
+  margin-bottom: 1.5em;
+}
+
+.layout-navy-timeline .candidate-name {
+  font-size: 2.35em;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: #1e293b;
+  letter-spacing: 0.05em;
+  line-height: 1;
+}
+
+/* --- CONTAINER-SCOPED STYLING RULES --- */
+
+/* 1. SECTION HEADERS */
+.layout-navy-timeline .sidebar .sidebar-title,
+.layout-navy-timeline .sidebar .section-title {
+  color: #ffffff;
+  font-size: 1.15em;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: 0.1em solid #475569;
+  padding-bottom: 0.3em;
+  margin-bottom: 0.6em;
+}
+
+.layout-navy-timeline .main-content .sidebar-title,
+.layout-navy-timeline .main-content .section-title {
+  font-size: 1.05em;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--cv-accent, #323f4f);
+  border-bottom: 0.1em solid #e2e8f0;
+  padding-bottom: 0.3em;
+  margin-bottom: 0.6em;
+}
+
+.layout-navy-timeline .sidebar .section-header {
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+  margin-bottom: 0.8em;
+}
+
+.layout-navy-timeline .main-content .section-header {
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+  margin-bottom: 0.8em;
+}
+
+.layout-navy-timeline .sidebar .section-icon-wrapper {
+  width: 1.9em;
+  height: 1.9em;
+  background-color: #475569;
+  color: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.layout-navy-timeline .main-content .section-icon-wrapper {
+  width: 1.9em;
+  height: 1.9em;
+  background-color: var(--cv-accent, #323f4f);
+  color: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.layout-navy-timeline .section-icon-wrapper svg {
+  width: 1.1em;
+  height: 1.1em;
+}
+
+/* 2. PERSONAL INFO */
+.layout-navy-timeline .sidebar .info-item {
+  margin-bottom: 0.6em;
+}
+
+.layout-navy-timeline .main-content .info-item {
+  margin-bottom: 0.6em;
+  display: inline-block;
+  margin-right: 1.5em;
+}
+
+.layout-navy-timeline .sidebar .info-label {
+  color: #94a3b8;
+  font-size: 0.88em;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  display: flex;
+  align-items: center;
+  gap: 0.4em;
+  margin-bottom: 0.2em;
+}
+
+.layout-navy-timeline .main-content .info-label {
+  color: #64748b;
+  font-size: 0.85em;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  display: flex;
+  align-items: center;
+  gap: 0.4em;
+  margin-bottom: 0.2em;
+}
+
+.layout-navy-timeline .sidebar .info-label svg {
+  width: 1.1em;
+  height: 1.1em;
+  color: #94a3b8;
+  flex-shrink: 0;
+}
+
+.layout-navy-timeline .main-content .info-label svg {
+  width: 1.1em;
+  height: 1.1em;
+  color: var(--cv-accent, #323f4f);
+  flex-shrink: 0;
+}
+
+.layout-navy-timeline .sidebar .info-value {
+  color: #ffffff;
+  font-weight: 500;
+  padding-left: 1.5em;
+  word-break: break-all;
+}
+
+.layout-navy-timeline .main-content .info-value {
+  color: #1e293b;
+  font-weight: 500;
+  padding-left: 1.5em;
+  word-break: break-all;
+}
+
+.layout-navy-timeline .sidebar .info-value a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.layout-navy-timeline .main-content .info-value a {
+  color: var(--cv-accent, #323f4f);
+  text-decoration: none;
+}
+
+.layout-navy-timeline .info-value a:hover {
+  text-decoration: underline;
+}
+
+/* 3. SKILLS & LANGUAGES STAR RATINGS */
+.layout-navy-timeline .rating-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.45em;
+}
+
+.layout-navy-timeline .sidebar .rating-name {
+  color: #e2e8f0;
+}
+
+.layout-navy-timeline .main-content .rating-name {
+  color: #1e293b;
+  font-weight: 500;
+}
+
+.layout-navy-timeline .sidebar .rating-stars {
+  color: var(--cv-accent, #2dd4bf);
+  font-family: monospace;
+  font-size: 1.05em;
+  letter-spacing: -0.1em;
+}
+
+.layout-navy-timeline .main-content .rating-stars {
+  color: var(--cv-accent, #323f4f);
+  font-family: monospace;
+  font-size: 1.05em;
+  letter-spacing: -0.1em;
+}
+
+.layout-navy-timeline .sidebar .rating-stars .empty-star {
+  opacity: 0.25;
+  color: #94a3b8;
+}
+
+.layout-navy-timeline .main-content .rating-stars .empty-star {
+  opacity: 1;
+  color: #e2e8f0;
+}
+
+/* 4. HOBBIES LIST */
+.layout-navy-timeline .sidebar .hobbies-list {
+  list-style-type: disc;
+  padding-left: 1.2em;
+}
+
+.layout-navy-timeline .main-content .hobbies-list {
+  list-style-type: disc;
+  padding-left: 1.2em;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em 1.5em;
+}
+
+.layout-navy-timeline .sidebar .hobbies-list li {
+  margin-bottom: 0.35em;
+  color: #e2e8f0;
+}
+
+.layout-navy-timeline .main-content .hobbies-list li {
+  margin-bottom: 0.35em;
+  color: #334155;
+}
+
+/* 5. TIMELINES */
+.layout-navy-timeline .timeline-section {
+  margin-bottom: 1.1em;
+}
+
+.layout-navy-timeline .sidebar .timeline-container {
+  border-left: 0.12em solid #475569;
+  margin-left: 0.9em;
+  padding-left: 1.2em;
+  position: relative;
+}
+
+.layout-navy-timeline .main-content .timeline-container {
+  border-left: 0.12em solid #e2e8f0;
+  margin-left: 0.9em;
+  padding-left: 1.5em;
+  position: relative;
+}
+
+.layout-navy-timeline .timeline-item {
+  position: relative;
+  margin-bottom: 0.85em;
+}
+
+.layout-navy-timeline .timeline-item:last-child {
+  margin-bottom: 0;
+}
+
+.layout-navy-timeline .sidebar .timeline-dot {
+  position: absolute;
+  left: -1.65em;
+  top: 0.35em;
+  width: 0.7em;
+  height: 0.7em;
+  border-radius: 50%;
+  border: 0.15em solid #94a3b8;
+  background-color: var(--cv-accent, #323f4f);
+}
+
+.layout-navy-timeline .main-content .timeline-dot {
+  position: absolute;
+  left: -1.95em;
+  top: 0.35em;
+  width: 0.7em;
+  height: 0.7em;
+  border-radius: 50%;
+  border: 0.15em solid #94a3b8;
+  background-color: #ffffff;
+}
+
+.layout-navy-timeline .sidebar .timeline-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2em;
+}
+
+.layout-navy-timeline .main-content .timeline-grid {
+  display: grid;
+  grid-template-columns: 8em 1fr;
+  gap: 0.8em;
+}
+
+.layout-navy-timeline .sidebar .timeline-period {
+  font-weight: 700;
+  color: #94a3b8;
+  font-size: 0.88em;
+}
+
+.layout-navy-timeline .main-content .timeline-period {
+  font-weight: 700;
+  color: #64748b;
+  font-size: 0.95em;
+  padding-top: 0.1em;
+}
+
+.layout-navy-timeline .timeline-content {
+  font-size: 1em;
+}
+
+.layout-navy-timeline .sidebar .timeline-job-title {
+  font-weight: 800;
+  color: #ffffff;
+  line-height: 1.25;
+}
+
+.layout-navy-timeline .main-content .timeline-job-title {
+  font-weight: 800;
+  color: #1e293b;
+  line-height: 1.25;
+}
+
+.layout-navy-timeline .sidebar .timeline-subtitle {
+  color: #cbd5e1;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.layout-navy-timeline .main-content .timeline-subtitle {
+  color: #475569;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.layout-navy-timeline .sidebar .timeline-details {
+  color: #cbd5e1;
+  font-style: italic;
+  font-size: 0.88em;
+  margin-top: 0.2em;
+  opacity: 0.8;
+}
+
+.layout-navy-timeline .main-content .timeline-details {
+  color: #64748b;
+  font-style: italic;
+  font-size: 0.88em;
+  margin-top: 0.2em;
+}
+
+/* Horizontal section divider */
+.layout-navy-timeline .section-divider {
+  border-top: 0.1em solid #f1f5f9;
+  margin: 0.6em 0;
+}
+
+/* Candidate Summary block */
+.layout-navy-timeline .candidate-summary {
+  font-size: 0.95em;
+  line-height: 1.4;
+  color: #475569;
+  margin-top: 0.8em;
+  border-top: 0.1em solid #e2e8f0;
+  padding-top: 0.6em;
+}
+
+/* New components color shifts & customization */
+.layout-navy-timeline .sidebar .tag-item {
+  background-color: #475569;
+  color: #ffffff;
+}
+
+.layout-navy-timeline .main-content .tag-item {
+  background-color: #f1f5f9;
+  color: #1e293b;
+}
+
+.layout-navy-timeline .sidebar .certificate-link,
+.layout-navy-timeline .sidebar .reference-contact {
+  color: #ffffff;
+}
+
+.layout-navy-timeline .main-content .certificate-link,
+.layout-navy-timeline .main-content .reference-contact {
+  color: var(--cv-accent, #323f4f);
+}
+
+.layout-navy-timeline .sidebar .certificate-issuer,
+.layout-navy-timeline .sidebar .certificate-date,
+.layout-navy-timeline .sidebar .reference-role,
+.layout-navy-timeline .sidebar .reference-company {
+  color: #cbd5e1;
+}
+
+.layout-navy-timeline .main-content .certificate-issuer,
+.layout-navy-timeline .main-content .reference-role {
+  color: #475569;
+}

@@ -1,0 +1,262 @@
+{
+  "personal": {
+    "name": "Max Mustermann",
+    "photo": "",
+    "summary": "Erfahrener Full-Stack Webentwickler mit Leidenschaft für moderne Webtechnologien, performante Benutzeroberflächen und cleanen Code. Mehrjährige Projekterfahrung im Design und der Implementierung skalierbarer Webanwendungen.",
+    "accentColor": "#6366f1"
+  },
+  "groups": [
+    {
+      "id": "group-personal-info",
+      "title": "Persönliche Daten",
+      "type": "personal-info",
+      "icon": "user",
+      "column": "left",
+      "order": 1,
+      "scale": 9,
+      "collapsed": false,
+      "items": [
+        {
+          "label": "Adresse",
+          "value": "Musterstraße 42\n12345 Musterstadt",
+          "icon": "map",
+          "url": "",
+          "collapsed": false
+        },
+        {
+          "label": "E-Mail",
+          "value": "max.mustermann@example.com",
+          "icon": "mail",
+          "url": "mailto:max.mustermann@example.com",
+          "collapsed": false
+        },
+        {
+          "label": "Telefon",
+          "value": "+49 123 4567890",
+          "icon": "phone",
+          "url": "tel:+491234567890",
+          "collapsed": false
+        },
+        {
+          "label": "GitHub",
+          "value": "github.com/max-mustermann",
+          "icon": "code",
+          "url": "https://github.com",
+          "collapsed": false
+        }
+      ]
+    },
+    {
+      "id": "group-experience",
+      "title": "Berufserfahrung",
+      "type": "timeline",
+      "icon": "briefcase",
+      "column": "right",
+      "order": 1,
+      "scale": 9.5,
+      "collapsed": false,
+      "items": [
+        {
+          "period": "2024 - Heute",
+          "title": "Senior Frontend Developer",
+          "subtitle": "TechCorp Solutions GmbH",
+          "details": "• Leitung eines Frontend-Teams bei der Entwicklung einer hochskalierbaren Cloud-Plattform.\n• Optimierung der Build-Pipeline und Migration auf Vite, was die Ladezeit um 40% reduzierte.\n• Implementierung barrierefreier UI-Komponenten nach WCAG Richtlinien.",
+          "collapsed": false
+        },
+        {
+          "period": "2021 - 2024",
+          "title": "Full-Stack Webentwickler",
+          "subtitle": "WebCraft Media KG",
+          "details": "• Konzeption und agile Entwicklung von E-Commerce-Plattformen mit Node.js, Express und React.\n• Entwurf performanter REST- und GraphQL APIs.\n• Integration von Stripe-Bezahlsystemen und automatisierten Abrechnungsprozessen.",
+          "collapsed": false
+        }
+      ]
+    },
+    {
+      "id": "group-education",
+      "title": "Ausbildung",
+      "type": "timeline",
+      "icon": "academic-cap",
+      "column": "right",
+      "order": 2,
+      "scale": 9.5,
+      "collapsed": false,
+      "items": [
+        {
+          "period": "2018 - 2021",
+          "title": "M.Sc. Praktische Informatik",
+          "subtitle": "Technische Universität Berlin",
+          "details": "Schwerpunkte: Software-Architektur, Verteilte Systeme und Cloud Computing.\nMasterarbeit: Leistungsanalyse von Serverless-Architekturen.",
+          "collapsed": false
+        },
+        {
+          "period": "2015 - 2018",
+          "title": "B.Sc. Informatik",
+          "subtitle": "Universität Leipzig",
+          "details": "Abschlussarbeit: Entwicklung einer interaktiven Visualisierungskomponente für Graphenstrukturen.",
+          "collapsed": false
+        }
+      ]
+    },
+    {
+      "id": "group-skills",
+      "title": "Fähigkeiten",
+      "type": "skills",
+      "icon": "book",
+      "column": "left",
+      "order": 2,
+      "scale": 9,
+      "collapsed": false,
+      "ratingStyle": "stars",
+      "items": [
+        {
+          "name": "JavaScript (ES6+) / TypeScript",
+          "rating": 5,
+          "collapsed": false
+        },
+        {
+          "name": "React / Next.js",
+          "rating": 5,
+          "collapsed": false
+        },
+        {
+          "name": "Node.js / Express",
+          "rating": 4,
+          "collapsed": false
+        },
+        {
+          "name": "HTML5 / CSS3 / Sass",
+          "rating": 4,
+          "collapsed": false
+        },
+        {
+          "name": "SQL (PostgreSQL) / NoSQL",
+          "rating": 3,
+          "collapsed": false
+        }
+      ]
+    },
+    {
+      "id": "group-languages",
+      "title": "Sprachkenntnisse",
+      "type": "languages",
+      "icon": "globe",
+      "column": "left",
+      "order": 3,
+      "scale": 9,
+      "collapsed": false,
+      "ratingStyle": "dots",
+      "items": [
+        {
+          "name": "Deutsch (Muttersprache)",
+          "rating": 5,
+          "collapsed": false
+        },
+        {
+          "name": "Englisch (Verhandlungssicher)",
+          "rating": 4,
+          "collapsed": false
+        },
+        {
+          "name": "Französisch (Grundkenntnisse)",
+          "rating": 2,
+          "collapsed": false
+        }
+      ]
+    },
+    {
+      "id": "group-tags",
+      "title": "Technologie-Stack",
+      "type": "tag-cloud",
+      "icon": "terminal",
+      "column": "left",
+      "order": 4,
+      "scale": 9,
+      "collapsed": false,
+      "items": [
+        { "name": "Vite", "description": "", "collapsed": true },
+        { "name": "Webpack", "description": "", "collapsed": true },
+        { "name": "TailwindCSS", "description": "", "collapsed": true },
+        { "name": "Git / GitHub", "description": "", "collapsed": true },
+        { "name": "Docker", "description": "", "collapsed": true },
+        { "name": "AWS (S3/EC2)", "description": "", "collapsed": true },
+        { "name": "Jest / Cypress", "description": "", "collapsed": true }
+      ]
+    },
+    {
+      "id": "group-certs",
+      "title": "Zertifikate",
+      "type": "certificates",
+      "icon": "award",
+      "column": "right",
+      "order": 3,
+      "scale": 9.5,
+      "collapsed": false,
+      "items": [
+        {
+          "title": "AWS Certified Solutions Architect - Associate",
+          "issuer": "Amazon Web Services",
+          "date": "März 2024",
+          "url": "https://aws.amazon.com",
+          "collapsed": false
+        },
+        {
+          "title": "Professional Scrum Master I (PSM I)",
+          "issuer": "Scrum.org",
+          "date": "Oktober 2023",
+          "url": "",
+          "collapsed": false
+        }
+      ]
+    },
+    {
+      "id": "group-references",
+      "title": "Referenzen",
+      "type": "references",
+      "icon": "user-check",
+      "column": "right",
+      "order": 4,
+      "scale": 9.5,
+      "collapsed": true,
+      "items": [
+        {
+          "name": "Dr. Sarah Schmidt",
+          "role": "CTO",
+          "company": "TechCorp Solutions GmbH",
+          "email": "sarah.schmidt@example.com",
+          "phone": "+49 30 1234567",
+          "collapsed": false
+        }
+      ]
+    },
+    {
+      "id": "group-hobbies",
+      "title": "Hobbys",
+      "type": "hobbies",
+      "icon": "heart",
+      "column": "left",
+      "order": 5,
+      "scale": 9,
+      "collapsed": false,
+      "items": [
+        { "name": "Open-Source-Software", "description": "", "collapsed": true },
+        { "name": "Fotografie", "description": "", "collapsed": true },
+        { "name": "Bouldern / Klettern", "description": "", "collapsed": true }
+      ]
+    },
+    {
+      "id": "group-other-details",
+      "title": "Sonstiges",
+      "type": "two-column-list",
+      "icon": "info",
+      "column": "left",
+      "order": 6,
+      "scale": 9,
+      "collapsed": false,
+      "items": [
+        { "name": "Führerschein", "description": "Klasse B (PKW)", "collapsed": true },
+        { "name": "Reisebereitschaft", "description": "Bis zu 20% im Inland", "collapsed": true }
+      ]
+    }
+  ]
+}

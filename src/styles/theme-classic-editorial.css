@@ -1,0 +1,272 @@
+/* Theme: Classic Editorial - A prestigious, recruiter-friendly design */
+
+.layout-classic-editorial {
+  display: flex;
+  flex-direction: column;
+  padding: 2.2em 2.5em;
+  line-height: 1.4;
+  color: #1a202c;
+  background-color: #ffffff;
+  font-family: 'Georgia', 'Times New Roman', serif;
+}
+
+/* TOP HEADER */
+.layout-classic-editorial .header-area {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 0.15em solid var(--cv-accent, #7f1d1d);
+  padding-bottom: 1.2em;
+  margin-bottom: 1.5em;
+}
+
+.layout-classic-editorial .header-text-container {
+  flex-grow: 1;
+}
+
+.layout-classic-editorial .candidate-name {
+  font-size: 2.5em;
+  font-weight: 700;
+  color: var(--cv-accent, #7f1d1d);
+  margin-bottom: 0.4em;
+  line-height: 1;
+  font-family: 'Georgia', serif;
+}
+
+.layout-classic-editorial .personal-info-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4em 1em;
+  color: #4a5568;
+  font-family: 'Inter', sans-serif;
+}
+
+.layout-classic-editorial .info-item {
+  display: flex;
+  align-items: center;
+  gap: 0.25em;
+  font-size: 0.85em;
+  font-weight: 500;
+}
+
+.layout-classic-editorial .info-label {
+  display: flex;
+  align-items: center;
+}
+
+.layout-classic-editorial .info-label svg {
+  width: 1em;
+  height: 1em;
+  color: #7f1d1d;
+}
+
+.layout-classic-editorial .info-label .label-text {
+  display: none; /* Hide label texts for inline header */
+}
+
+.layout-classic-editorial .info-value a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.layout-classic-editorial .info-value a:hover {
+  color: var(--cv-accent, #7f1d1d);
+  text-decoration: underline;
+}
+
+.layout-classic-editorial .profile-photo {
+  width: 8em;
+  height: 8em;
+  border-radius: 50%;
+  border: 0.15em solid var(--cv-accent, #7f1d1d);
+  object-fit: cover;
+  margin-left: 1.5em;
+}
+
+/* CONTENT GRID */
+.layout-classic-editorial .content-grid {
+  display: grid;
+  grid-template-columns: 1.7fr 1fr;
+  gap: 2em;
+  flex-grow: 1;
+  overflow: hidden;
+}
+
+.layout-classic-editorial .main-column {
+  display: flex;
+  flex-direction: column;
+  gap: 1.4em;
+  border-right: 0.08em solid #e2e8f0;
+  padding-right: 1.6em;
+}
+
+.layout-classic-editorial .sidebar-column {
+  display: flex;
+  flex-direction: column;
+  gap: 1.4em;
+}
+
+/* SECTION HEADER (No icons, elegant serif title) */
+.layout-classic-editorial .cv-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.layout-classic-editorial .section-header {
+  margin-bottom: 0.8em;
+  border-bottom: 0.08em solid var(--cv-accent, #7f1d1d);
+  padding-bottom: 0.25em;
+}
+
+.layout-classic-editorial .section-icon-wrapper {
+  display: none; /* Hide section icons in classic theme */
+}
+
+.layout-classic-editorial .section-title {
+  font-size: 1.15em;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--cv-accent, #7f1d1d);
+  font-family: 'Georgia', serif;
+}
+
+/* CLEAN RECRUITER TIMELINE (No vertical line, no dots) */
+.layout-classic-editorial .timeline-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8em;
+}
+
+.layout-classic-editorial .timeline-item {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.layout-classic-editorial .timeline-dot {
+  display: none; /* No dots in classic layout */
+}
+
+.layout-classic-editorial .timeline-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1em;
+}
+
+.layout-classic-editorial .timeline-period {
+  font-size: 0.85em;
+  font-weight: 600;
+  color: var(--cv-accent, #7f1d1d);
+  font-family: 'Inter', sans-serif;
+  margin-bottom: 0.15em;
+}
+
+.layout-classic-editorial .timeline-content {
+  font-size: 0.95em;
+}
+
+.layout-classic-editorial .timeline-job-title {
+  font-size: 1.05em;
+  font-weight: 700;
+  color: #1a202c;
+  font-family: 'Georgia', serif;
+}
+
+.layout-classic-editorial .timeline-subtitle {
+  font-size: 0.9em;
+  font-weight: 500;
+  font-style: italic;
+  color: #4a5568;
+}
+
+.layout-classic-editorial .timeline-details {
+  font-size: 0.85em;
+  font-style: normal;
+  color: #4a5568;
+  margin-top: 0.2em;
+  font-family: 'Inter', sans-serif;
+  border-left: 0.15em solid var(--cv-accent, #7f1d1d);
+  padding-left: 0.5em;
+}
+
+/* Skills/Languages Styling */
+.layout-classic-editorial .rating-container {
+  font-family: 'Inter', sans-serif;
+}
+
+.layout-classic-editorial .rating-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.4em;
+  font-size: 0.9em;
+}
+
+.layout-classic-editorial .rating-name {
+  font-weight: 500;
+  color: #2d3748;
+}
+
+.layout-classic-editorial .rating-stars {
+  font-size: 0.85em;
+  letter-spacing: -0.05em;
+}
+
+.layout-classic-editorial .rating-stars .filled-star {
+  color: #7f1d1d;
+}
+
+.layout-classic-editorial .rating-stars .empty-star {
+  color: #e2e8f0;
+}
+
+/* Hobbies List */
+.layout-classic-editorial .hobbies-list {
+  padding-left: 1.2em;
+  font-family: 'Inter', sans-serif;
+  list-style-type: square;
+}
+
+.layout-classic-editorial .hobbies-list li {
+  margin-bottom: 0.35em;
+  font-size: 0.88em;
+  color: #2d3748;
+}
+
+.layout-classic-editorial .section-divider {
+  display: none;
+}
+
+/* Candidate Summary block */
+.layout-classic-editorial .candidate-summary {
+  font-size: 0.95em;
+  line-height: 1.4;
+  color: #4a5568;
+  margin-top: 0.6em;
+  font-family: 'Inter', sans-serif;
+}
+
+/* New components color shifts & customization */
+.layout-classic-editorial .tag-item {
+  background-color: #f7fafc;
+  border: 1px solid #e2e8f0;
+  color: #2d3748;
+  font-family: 'Inter', sans-serif;
+}
+
+.layout-classic-editorial .certificate-link,
+.layout-classic-editorial .reference-contact {
+  color: var(--cv-accent, #7f1d1d);
+}
+
+.layout-classic-editorial .certificate-issuer,
+.layout-classic-editorial .reference-role {
+  color: #4a5568;
+}
+
+.layout-classic-editorial .certificates-list,
+.layout-classic-editorial .references-list,
+.layout-classic-editorial .two-col-list {
+  font-family: 'Inter', sans-serif;
+}
